@@ -1,0 +1,354 @@
+{
+  "slp": [
+    {
+      "file": "data/slp/best/AES.slp",
+      "xor": 95,
+      "depth": 8
+    },
+    {
+      "file": "data/slp/paar/paar_best_AES_fwd.slp",
+      "xor": 108,
+      "depth": 3
+    },
+    {
+      "file": "data/slp/bp/AES_s0.txt",
+      "xor": 97,
+      "depth": 8
+    },
+    {
+      "file": "data/slp/bp/AES_s1.txt",
+      "xor": 97,
+      "depth": 8
+    },
+    {
+      "file": "data/slp/bp/AES_s2.txt",
+      "xor": 97,
+      "depth": 6
+    },
+    {
+      "file": "data/slp/bp/AES_s3.txt",
+      "xor": 98,
+      "depth": 8
+    },
+    {
+      "file": "data/slp/bp/AES_s4.txt",
+      "xor": 97,
+      "depth": 7
+    },
+    {
+      "file": "data/slp/bp/AES_s5.txt",
+      "xor": 98,
+      "depth": 6
+    },
+    {
+      "file": "data/slp/xiang/AES.out",
+      "xor": 95,
+      "depth": 8
+    },
+    {
+      "file": "data/slp/xiang/iter40/AES.out",
+      "xor": 95,
+      "depth": 8
+    },
+    {
+      "file": "data/slp/paar/paar_best_AES_inv.slp",
+      "xor": 166,
+      "depth": 8
+    },
+    {
+      "file": "data/slp/best/YM-C4.slp",
+      "xor": 99,
+      "depth": 4
+    },
+    {
+      "file": "data/slp/paar/paar_best_YM-C4_fwd.slp",
+      "xor": 101,
+      "depth": 4
+    },
+    {
+      "file": "data/slp/bp/YM-C4_s0.txt",
+      "xor": 99,
+      "depth": 4
+    },
+    {
+      "file": "data/slp/bp/YM-C4_s1.txt",
+      "xor": 99,
+      "depth": 7
+    },
+    {
+      "file": "data/slp/bp/YM-C4_s2.txt",
+      "xor": 99,
+      "depth": 6
+    },
+    {
+      "file": "data/slp/bp/YM-C4_s3.txt",
+      "xor": 100,
+      "depth": 5
+    },
+    {
+      "file": "data/slp/bp/YM-C4_s4.txt",
+      "xor": 100,
+      "depth": 6
+    },
+    {
+      "file": "data/slp/bp/YM-C4_s5.txt",
+      "xor": 100,
+      "depth": 5
+    },
+    {
+      "file": "data/slp/xiang/YM-C4.out",
+      "xor": 118,
+      "depth": 9
+    },
+    {
+      "file": "data/slp/xiang/iter40/YM-C4.out",
+      "xor": 114,
+      "depth": 8
+    },
+    {
+      "file": "data/slp/paar/paar_best_YM-C4_inv.slp",
+      "xor": 197,
+      "depth": 6
+    },
+    {
+      "file": "data/slp/best/YM-C4d.slp",
+      "xor": 110,
+      "depth": 5
+    },
+    {
+      "file": "data/slp/paar/paar_best_YM-C4d_fwd.slp",
+      "xor": 116,
+      "depth": 3
+    },
+    {
+      "file": "data/slp/bp/YM-C4d_s0.txt",
+      "xor": 111,
+      "depth": 5
+    },
+    {
+      "file": "data/slp/bp/YM-C4d_s1.txt",
+      "xor": 110,
+      "depth": 5
+    },
+    {
+      "file": "data/slp/bp/YM-C4d_s2.txt",
+      "xor": 114,
+      "depth": 7
+    },
+    {
+      "file": "data/slp/bp/YM-C4d_s3.txt",
+      "xor": 111,
+      "depth": 7
+    },
+    {
+      "file": "data/slp/bp/YM-C4d_s4.txt",
+      "xor": 113,
+      "depth": 5
+    },
+    {
+      "file": "data/slp/bp/YM-C4d_s5.txt",
+      "xor": 112,
+      "depth": 7
+    },
+    {
+      "file": "data/slp/xiang/YM-C4d.out",
+      "xor": 151,
+      "depth": 15
+    },
+    {
+      "file": "data/slp/xiang/iter40/YM-C4d.out",
+      "xor": 133,
+      "depth": 14
+    },
+    {
+      "file": "data/slp/paar/paar_best_YM-C4d_inv.slp",
+      "xor": 209,
+      "depth": 5
+    },
+    {
+      "file": "data/slp/best/LS16.slp",
+      "xor": 111,
+      "depth": 5
+    },
+    {
+      "file": "data/slp/paar/paar_best_LS16_fwd.slp",
+      "xor": 116,
+      "depth": 3
+    },
+    {
+      "file": "data/slp/bp/LS16_s0.txt",
+      "xor": 114,
+      "depth": 4
+    },
+    {
+      "file": "data/slp/bp/LS16_s1.txt",
+      "xor": 113,
+      "depth": 6
+    },
+    {
+      "file": "data/slp/bp/LS16_s2.txt",
+      "xor": 111,
+      "depth": 5
+    },
+    {
+      "file": "data/slp/bp/LS16_s3.txt",
+      "xor": 113,
+      "depth": 5
+    },
+    {
+      "file": "data/slp/bp/LS16_s4.txt",
+      "xor": 112,
+      "depth": 7
+    },
+    {
+      "file": "data/slp/bp/LS16_s5.txt",
+      "xor": 113,
+      "depth": 6
+    },
+    {
+      "file": "data/slp/paar/paar_best_LS16_inv.slp",
+      "xor": 206,
+      "depth": 6
+    },
+    {
+      "file": "data/slp/best/YM-C4s.slp",
+      "xor": 89,
+      "depth": 9
+    },
+    {
+      "file": "data/slp/paar/paar_best_YM-C4s_fwd.slp",
+      "xor": 98,
+      "depth": 4
+    },
+    {
+      "file": "data/slp/bp/YM-C4s_s0.txt",
+      "xor": 90,
+      "depth": 9
+    },
+    {
+      "file": "data/slp/bp/YM-C4s_s1.txt",
+      "xor": 89,
+      "depth": 10
+    },
+    {
+      "file": "data/slp/bp/YM-C4s_s2.txt",
+      "xor": 91,
+      "depth": 12
+    },
+    {
+      "file": "data/slp/bp/YM-C4s_s3.txt",
+      "xor": 92,
+      "depth": 8
+    },
+    {
+      "file": "data/slp/bp/YM-C4s_s4.txt",
+      "xor": 92,
+      "depth": 9
+    },
+    {
+      "file": "data/slp/bp/YM-C4s_s5.txt",
+      "xor": 89,
+      "depth": 9
+    },
+    {
+      "file": "data/slp/xiang/YM-C4s.out",
+      "xor": 90,
+      "depth": 6
+    },
+    {
+      "file": "data/slp/paar/paar_best_YM-C4s_inv.slp",
+      "xor": 158,
+      "depth": 6
+    },
+    {
+      "file": "data/slp/best/HAD-I.slp",
+      "xor": 96,
+      "depth": 8
+    },
+    {
+      "file": "data/slp/paar/paar_best_HAD-I_fwd.slp",
+      "xor": 100,
+      "depth": 5
+    },
+    {
+      "file": "data/slp/bp/HAD-I_s0.txt",
+      "xor": 99,
+      "depth": 6
+    },
+    {
+      "file": "data/slp/bp/HAD-I_s1.txt",
+      "xor": 99,
+      "depth": 6
+    },
+    {
+      "file": "data/slp/bp/HAD-I_s2.txt",
+      "xor": 99,
+      "depth": 5
+    },
+    {
+      "file": "data/slp/bp/HAD-I_s3.txt",
+      "xor": 99,
+      "depth": 5
+    },
+    {
+      "file": "data/slp/bp/HAD-I_s4.txt",
+      "xor": 100,
+      "depth": 7
+    },
+    {
+      "file": "data/slp/bp/HAD-I_s5.txt",
+      "xor": 100,
+      "depth": 9
+    },
+    {
+      "file": "data/slp/xiang/HAD-I.out",
+      "xor": 96,
+      "depth": 8
+    },
+    {
+      "file": "data/slp/paar/paar_best_HAD-I_inv.slp",
+      "xor": 100,
+      "depth": 5
+    }
+  ],
+  "rtl": [
+    {
+      "file": "data/rtl/aes_fwd_slp.v",
+      "xor": 95,
+      "depth": 8
+    },
+    {
+      "file": "data/rtl/ym_c4_fwd_slp.v",
+      "xor": 99,
+      "depth": 4
+    },
+    {
+      "file": "data/rtl/ym_c4d_fwd_slp.v",
+      "xor": 110,
+      "depth": 5
+    },
+    {
+      "file": "data/rtl/ls16_fwd_slp.v",
+      "xor": 111,
+      "depth": 5
+    },
+    {
+      "file": "data/rtl/ym_c4s_fwd_slp.v",
+      "xor": 89,
+      "depth": 9
+    },
+    {
+      "file": "data/rtl/had_i_fwd_slp.v",
+      "xor": 96,
+      "depth": 8
+    }
+  ],
+  "comparisons": {
+    "symbolic": "byte-identical",
+    "census": "all five CSV files byte-identical",
+    "independent_python": "JSON-equivalent",
+    "related_differentials": "JSON-equivalent",
+    "functional_rtl_regeneration": "all 73 files byte-identical",
+    "construction": "30 minimum witnesses and 7650 nonzero element costs certified"
+  }
+}

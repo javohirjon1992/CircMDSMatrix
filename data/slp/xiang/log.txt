@@ -1,0 +1,6 @@
+AES Xor Count = 95 iterations=43 budget_s=600
+YM-C4 Xor Count = 118 iterations=3 budget_s=600
+YM-C4d Xor Count = 151 iterations=1 budget_s=600
+LS16  iterations=0 budget_s=600
+YM-C4s Xor Count = 90 iterations=48 budget_s=600
+HAD-I Xor Count = 96 iterations=50 budget_s=600

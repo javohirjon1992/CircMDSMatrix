@@ -1,0 +1,58 @@
+{
+ "Kranz2017:AES": {
+  "xor": 97,
+  "depth": 8
+ },
+ "Xiang2020:AES": {
+  "xor": 92,
+  "depth": 6
+ },
+ "Kranz2017:LS16": {
+  "xor": 112,
+  "depth": 5
+ },
+ "Xiang2020:LS16": {
+  "xor": 121,
+  "depth": 11
+ },
+ "original_json:AES": {
+  "xor": 108,
+  "depth": 3
+ },
+ "original_verilog:AES": {
+  "xor": 108,
+  "depth": 3
+ },
+ "original_json:YM-C4": {
+  "xor": 100,
+  "depth": 4
+ },
+ "original_verilog:YM-C4": {
+  "xor": 100,
+  "depth": 4
+ },
+ "original_json:YM-C4d": {
+  "xor": 116,
+  "depth": 3
+ },
+ "original_verilog:YM-C4d": {
+  "xor": 116,
+  "depth": 3
+ },
+ "original_json:YM-C4s": {
+  "xor": 98,
+  "depth": 4
+ },
+ "original_verilog:YM-C4s": {
+  "xor": 98,
+  "depth": 4
+ },
+ "original_json:HAD-I": {
+  "xor": 100,
+  "depth": 5
+ },
+ "original_verilog:HAD-I": {
+  "xor": 100,
+  "depth": 5
+ }
+}

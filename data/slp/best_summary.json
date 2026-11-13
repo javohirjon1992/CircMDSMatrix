@@ -1,0 +1,106 @@
+{
+ "AES": {
+  "best_xor": 95,
+  "best_depth": 8,
+  "source": "xiang 600s",
+  "pareto_front_all": [
+   [
+    92,
+    6
+   ],
+   [
+    108,
+    3
+   ]
+  ],
+  "min_depth": 3
+ },
+ "YM-C4": {
+  "best_xor": 99,
+  "best_depth": 4,
+  "source": "bp YM-C4_s0",
+  "pareto_front_all": [
+   [
+    99,
+    4
+   ]
+  ],
+  "min_depth": 4
+ },
+ "YM-C4d": {
+  "best_xor": 110,
+  "best_depth": 5,
+  "source": "bp YM-C4d_s1",
+  "pareto_front_all": [
+   [
+    110,
+    5
+   ],
+   [
+    116,
+    3
+   ]
+  ],
+  "min_depth": 3
+ },
+ "LS16": {
+  "best_xor": 111,
+  "best_depth": 5,
+  "source": "bp LS16_s2",
+  "pareto_front_all": [
+   [
+    111,
+    5
+   ],
+   [
+    114,
+    4
+   ],
+   [
+    116,
+    3
+   ]
+  ],
+  "min_depth": 3
+ },
+ "YM-C4s": {
+  "best_xor": 89,
+  "best_depth": 9,
+  "source": "bp YM-C4s_s5",
+  "pareto_front_all": [
+   [
+    89,
+    9
+   ],
+   [
+    90,
+    6
+   ],
+   [
+    98,
+    4
+   ]
+  ],
+  "min_depth": 4
+ },
+ "HAD-I": {
+  "best_xor": 96,
+  "best_depth": 8,
+  "source": "xiang 600s",
+  "pareto_front_all": [
+   [
+    96,
+    8
+   ],
+   [
+    99,
+    5
+   ],
+   [
+    102,
+    4
+   ]
+  ],
+  "min_depth": 4
+ }
+}

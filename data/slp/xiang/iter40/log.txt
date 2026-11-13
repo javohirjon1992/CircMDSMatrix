@@ -1,0 +1,1 @@
+AES Xor Count = 95 iterations=40 wall_s=624

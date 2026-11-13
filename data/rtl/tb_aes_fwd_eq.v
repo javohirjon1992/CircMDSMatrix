@@ -1,0 +1,17 @@
+`timescale 1ns/1ps
+module tb_aes_fwd_eq;
+  reg [31:0] x; wire [31:0] y; integer i, errors;
+  reg [63:0] mem [0:2031];
+  aes_fwd_eq dut(.x(x), .y(y));
+  initial begin
+    $readmemh("aes_fwd_eq.vec", mem);
+    errors = 0;
+    for (i = 0; i < 2032; i = i + 1) begin
+      x = mem[i][63:32]; #1;
+      if (y !== mem[i][31:0]) errors = errors + 1;
+    end
+    if (errors == 0) $display("PASS aes_fwd_eq 2032 vectors");
+    else $display("FAIL aes_fwd_eq %0d errors", errors);
+    $finish;
+  end
+endmodule

@@ -1,0 +1,22 @@
+{
+ "AES": {
+  "xor": 95,
+  "depth": 8
+ },
+ "YM-C4": {
+  "xor": 118,
+  "depth": 9
+ },
+ "YM-C4d": {
+  "xor": 151,
+  "depth": 15
+ },
+ "YM-C4s": {
+  "xor": 90,
+  "depth": 6
+ },
+ "HAD-I": {
+  "xor": 96,
+  "depth": 8
+ }
+}

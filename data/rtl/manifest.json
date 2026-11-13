@@ -1,0 +1,86 @@
+{
+ "aes_fwd_slp": {
+  "xor": 95,
+  "depth": 8,
+  "vectors": 2032
+ },
+ "aes_fwd_eq": {
+  "vectors": 2032
+ },
+ "aes_inv_eq": {
+  "vectors": 2032
+ },
+ "aes_bidir_eq": {
+  "vectors": 4064
+ },
+ "ym_c4_fwd_slp": {
+  "xor": 99,
+  "depth": 4,
+  "vectors": 2032
+ },
+ "ym_c4_fwd_eq": {
+  "vectors": 2032
+ },
+ "ym_c4_inv_eq": {
+  "vectors": 2032
+ },
+ "ym_c4_bidir_eq": {
+  "vectors": 4064
+ },
+ "ym_c4d_fwd_slp": {
+  "xor": 110,
+  "depth": 5,
+  "vectors": 2032
+ },
+ "ym_c4d_fwd_eq": {
+  "vectors": 2032
+ },
+ "ym_c4d_inv_eq": {
+  "vectors": 2032
+ },
+ "ym_c4d_bidir_eq": {
+  "vectors": 4064
+ },
+ "ls16_fwd_slp": {
+  "xor": 111,
+  "depth": 5,
+  "vectors": 2032
+ },
+ "ls16_fwd_eq": {
+  "vectors": 2032
+ },
+ "ls16_inv_eq": {
+  "vectors": 2032
+ },
+ "ls16_bidir_eq": {
+  "vectors": 4064
+ },
+ "ym_c4s_fwd_slp": {
+  "xor": 89,
+  "depth": 9,
+  "vectors": 2032
+ },
+ "ym_c4s_fwd_eq": {
+  "vectors": 2032
+ },
+ "ym_c4s_inv_eq": {
+  "vectors": 2032
+ },
+ "ym_c4s_bidir_eq": {
+  "vectors": 4064
+ },
+ "had_i_fwd_slp": {
+  "xor": 96,
+  "depth": 8,
+  "vectors": 2032
+ },
+ "had_i_fwd_eq": {
+  "vectors": 2032
+ },
+ "had_i_inv_eq": {
+  "vectors": 2032
+ },
+ "had_i_bidir_eq": {
+  "vectors": 4064
+ }
+}

@@ -1,0 +1,10 @@
+FIPS197 vector 0: 3925841d02dc09fbdc118597196a0b32 PASS
+FIPS197 vector 1: 69c4e0d86a7b0430d8cdb78070b4c55a PASS
+{
+  "AES-128": {"polynomial": "0x11B", "family": "circulant", "first_row": "02 03 01 01", "involutory": false, "fixed_vector": "69c4e0d86a7b0430d8cdb78070b4c55a", "fixed_decrypt_ok": true, "random_roundtrips": 10000, "roundtrip_failures": 0, "integral3_balanced": "100/100", "integral4_balanced": "0/100"},
+  "YM-AES-C4": {"polynomial": "0x14D", "family": "circulant", "first_row": "01 01 02 A4", "involutory": false, "fixed_vector": "46ad637f7f9a3d9ec8c6c705a8662e3d", "fixed_decrypt_ok": true, "random_roundtrips": 10000, "roundtrip_failures": 0, "integral3_balanced": "100/100", "integral4_balanced": "0/100"},
+  "YM-AES-C4d": {"polynomial": "0x187", "family": "circulant", "first_row": "01 01 04 C3", "involutory": false, "fixed_vector": "113b1a5b297a4933d3740f1d0a13eae5", "fixed_decrypt_ok": true, "random_roundtrips": 10000, "roundtrip_failures": 0, "integral3_balanced": "100/100", "integral4_balanced": "0/100"},
+  "LS-AES": {"polynomial": "0x1C3", "family": "circulant", "first_row": "01 01 02 91", "involutory": false, "fixed_vector": "df12dc6499b7005369f82bf94aa6371b", "fixed_decrypt_ok": true, "random_roundtrips": 10000, "roundtrip_failures": 0, "integral3_balanced": "100/100", "integral4_balanced": "0/100"},
+  "YM-AES-C4s": {"polynomial": "0x1C3", "family": "circulant", "first_row": "01 02 02 03", "involutory": false, "fixed_vector": "e04704a173adc89e5fab65f75cfa8783", "fixed_decrypt_ok": true, "random_roundtrips": 10000, "roundtrip_failures": 0, "integral3_balanced": "100/100", "integral4_balanced": "0/100"},
+  "YM-AES-I4": {"polynomial": "0x165", "family": "hadamard", "first_row": "01 02 B2 B0", "involutory": true, "fixed_vector": "6898a3ac4e91cd1687202246552b7b8c", "fixed_decrypt_ok": true, "random_roundtrips": 10000, "roundtrip_failures": 0, "integral3_balanced": "100/100", "integral4_balanced": "0/100"}
+}

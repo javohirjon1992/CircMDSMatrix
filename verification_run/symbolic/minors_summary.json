@@ -1,0 +1,196 @@
+{
+  "total_minors": 69,
+  "by_order": {
+    "1": 16,
+    "2": 36,
+    "3": 16,
+    "4": 1
+  },
+  "distinct_forms": {
+    "1": {
+      "1": 8,
+      "a": 4,
+      "b": 4
+    },
+    "2": {
+      "b + 1": 4,
+      "a*b + 1": 8,
+      "a + b**2": 4,
+      "a + 1": 4,
+      "a + b": 8,
+      "a**2 + b": 4,
+      "a**2 + 1": 2,
+      "b**2 + 1": 2
+    },
+    "3": {
+      "a**2 + a*b**2 + a + 1": 4,
+      "a**2 + b**3 + b + 1": 4,
+      "a**3 + a + b**2 + 1": 4,
+      "a**2*b + b**2 + b + 1": 4
+    },
+    "4": {
+      "a**4 + b**4": 1
+    }
+  },
+  "determinant": "a**4 + b**4",
+  "adjugate_offset_to_Q": {
+    "0": "Q1",
+    "1": "Q3",
+    "2": "Q4",
+    "3": "Q2"
+  },
+  "two_by_two_orbits": [
+    {
+      "representative": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "size": 4,
+      "minor": "b + 1"
+    },
+    {
+      "representative": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "size": 4,
+      "minor": "a*b + 1"
+    },
+    {
+      "representative": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "size": 4,
+      "minor": "a + b**2"
+    },
+    {
+      "representative": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "size": 4,
+      "minor": "a + 1"
+    },
+    {
+      "representative": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "size": 4,
+      "minor": "a + b"
+    },
+    {
+      "representative": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "size": 4,
+      "minor": "a**2 + b"
+    },
+    {
+      "representative": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "size": 4,
+      "minor": "a + b"
+    },
+    {
+      "representative": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "size": 2,
+      "minor": "a**2 + 1"
+    },
+    {
+      "representative": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "size": 4,
+      "minor": "a*b + 1"
+    },
+    {
+      "representative": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "size": 2,
+      "minor": "b**2 + 1"
+    }
+  ],
+  "transpose_symmetry": {
+    "Q1": "Q3",
+    "Q2": "Q4",
+    "Q3": "Q1",
+    "Q4": "Q2"
+  },
+  "Q_irreducible_over_GF2": {
+    "Q1": true,
+    "Q2": true,
+    "Q3": true,
+    "Q4": true
+  }
+}

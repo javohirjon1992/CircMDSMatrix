@@ -1,0 +1,2 @@
+differential (ShiftRows): 1 5 9 25 26 30 34 50 51 55 59 75
+linear (inverse ShiftRows): 1 5 9 25 26 30 34 50 51 55 59 75
