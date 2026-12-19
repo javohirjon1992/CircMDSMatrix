@@ -1,0 +1,32 @@
+{
+  "project": "Access-2026-59258",
+  "researcher": "",
+  "institution": "",
+  "experiment_notes": "",
+  "degree_min": 4,
+  "degree_max": 16,
+  "census_cutoff": 16,
+  "compiler": "g++",
+  "compiler_flags": ["-O3", "-std=c++17"],
+  "seed": 20261218,
+  "selected_paar_restarts": 60,
+  "depth_study_caps": [2, 3, 4, 5, 6, null],
+  "depth_study_restarts_per_cap": 100,
+  "distance_guided_restarts": 5,
+  "census_paar_restarts": 10,
+  "aes_like_roundtrips": 10000,
+  "run_independent_census_minor_check": true,
+  "run_census_circuits": true,
+  "run_rd": true,
+  "run_aes_like": true,
+  "manual_environment_notes": "",
+  "external_verified_slp_directory": "external_slp",
+  "matrices": [
+    {"name": "AES", "polynomial": "0x11B", "row": ["0x02", "0x03", "0x01", "0x01"], "kind": "circulant"},
+    {"name": "YM-C4", "polynomial": "0x14D", "row": ["0x01", "0x01", "0x02", "0xA4"], "kind": "circulant"},
+    {"name": "YM-C4d", "polynomial": "0x187", "row": ["0x01", "0x01", "0x04", "0xC3"], "kind": "circulant"},
+    {"name": "LS16", "polynomial": "0x1C3", "row": ["0x01", "0x01", "0x02", "0x91"], "kind": "circulant"},
+    {"name": "YM-C4s", "polynomial": "0x1C3", "row": ["0x01", "0x02", "0x02", "0x03"], "kind": "circulant"},
+    {"name": "HAD-I", "polynomial": "0x165", "row": ["0x01", "0x02", "0xB2", "0xB0"], "kind": "hadamard"}
+  ]
+}

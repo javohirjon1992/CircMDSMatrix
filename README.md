@@ -1,81 +1,146 @@
-# Supplementary material
+# CircMDSMatrix
 
 **Algebraic Construction and Exact Direct-XOR Minima of Four-Word Circulant MDS Matrices**
 
-This package accompanies the article. There is no ASIC/FPGA synthesis workflow or physical area, delay, or power result. Verilog is included only as a functional specification of the binary linear maps.
+Reproducibility artifact for the revised research manuscript. The prepared artifact version
+is **2.0.0-revised**. It contains the mathematical certificates, actual computational results,
+source code, reproducible circuit experiments and figure data.
 
-## Verification
+## Verified results
 
-Requirements: Python 3 with NumPy and SymPy; GCC for full verification. Matplotlib is needed only for figures. No external optimizer is needed to verify the supplied SLPs.
+| Quantity | Recorded result |
+| --- | ---: |
+| Polynomial bases, degrees 4–16 | 8,795 |
+| Certified direct-XOR minima | 8,795 |
+| Bases attaining admissible-pair bound | 8,794 |
+| Irreducible trinomial bases | 31 |
+| Degree-eight polynomial representations | 30 |
+| Parametric pairs independently checked | 1,966,080 |
+| First-row MDS rotation classes at coefficient-cost cutoff 16 | 2,540 |
+| Matched SLP configurations per matrix and direction | 667 |
+| Verified SLP records | 8,004 |
 
-From this directory:
+An exact direct-XOR minimum applies within the stated field-circulant, polynomial-basis
+cost model; it is not a lower bound for unrestricted circuits with shared XORs.
+For irreducible trinomials of degree n ≥ 4, the exact direct minimum is 12n + 12.
+Published circuit benchmarks and the prior 128-XOR optimum are distinguished from
+new experimental results.
 
-```bash
-python3 code/verify_package.py
-python3 code/verify_package.py --full
-python3 code/construct_minima.py
-gcc -O3 -std=c11 -o degree_survey code/degree_survey.c
-./degree_survey 4 16 per_polynomial.csv summary.csv
-python3 code/degree_survey_check.py
-python3 code/toeplitz_check.py
-```
+## Quick verification (Windows, Linux or WSL)
 
-The first command verifies stored Paar, Boyar--Peralta, Xiang, and selected best SLPs and six SLP-form Verilog maps using symbolic binary row masks (equivalent to checking all 32 basis vectors). It also regenerates all 69 symbolic minors. The full command additionally compiles and reruns the C census, independently repeats the Python arithmetic checks, runs the active-S-box and AES-like functional programs, and reproduces the related-differential counts. Assertions fail on a discrepancy. Outputs are written to `verification_run/`, without overwriting `data/`. Full verification may take several minutes.
-
-The construction command implements the cost-ordered algorithm in the article and writes `constructed_minima.csv` (30 certified witnesses) and `element_costs.csv` (7650 nonzero-element costs).
-
-`degree_survey.c` computes the exact minimum for every polynomial basis of degrees 4 to 16 (8795 bases, under one minute on one core); its output is stored in `data/degrees/`. `degree_survey_check.py` repeats degrees 4 and 5 by an unpruned enumeration of all rows and compares degree 8 with the census. `toeplitz_check.py` confirms that the Toeplitz matrix of Sarkar and Syed over 0x1C3 is MDS with 123 direct XORs.
-
-## Data and provenance
-
-- `data/census/`: five CSV files, including 2540 candidate rows, 92 canonical minimum witnesses, all 30 field minima, and criterion comparisons.
-- `data/degrees/`: per-polynomial and per-degree results of the survey of degrees 4 to 16.
-- `data/symbolic/`: all 69 minors, their multiplicities, and orbit representatives.
-- `data/field_checks.json`: independent multiplication-matrix arithmetic certificate.
-- `data/matrices/`: six binary maps and their inverses, with an explicit bit convention.
-- `data/slp/`: supplied optimization outputs, seed summaries, best programs, and Pareto data. These are heuristic upper bounds, never exact SLP minima.
-- `data/rtl/`: equation and SLP Verilog, inverse and bidirectional functional maps, testbenches, and deterministic vectors. The files are reproduced byte-for-byte by `gen_rtl.py`; the six SLP designs are also interpreted independently as binary linear programs by the verification driver.
-- `data/security/`: supplied active-S-box, related-differential, and functional AES-like outputs.
-- `verification_run/`: logs and certificates written by the verification driver. Executable binaries are not distributed; the driver rebuilds them.
-- `auxiliary/`: C sources and data of a table-based software experiment. They are not used in the article and support no runtime claim.
-- `figures/`: the three vector figures used in the paper.
-
-The outputs of the Xiang et al. tool (600-second runs in `data/slp/xiang/`, 40-iteration runs in `data/slp/xiang/iter40/`) and of the greedy seed sweeps are stored as produced; the verification driver checks every stored program but does not repeat the timed searches. Iteration counts within a time budget depend on the machine. The article reports the Xiang et al. tool only where it produced a circuit below the direct count; the remaining outputs are kept for completeness. Subsequent methods such as Yuan et al. (2024) are discussed in the article but are not benchmarked here.
-
-## Repeating optimization
+Python 3.12 is recommended. No third-party Python packages or compiler are needed
+for this offline validation of the captured certificates:
 
 ```bash
-gcc -O3 -std=c11 -o code/slp_tools code/slp_tools.c
-python3 code/linmap.py data/matrices
-python3 code/run_paar.py data/slp/paar data/census 10 1
-bash code/run_bp.sh
+python scripts/verify_release.py
 ```
 
-These commands overwrite optimization data. Use a copy of the package when experimenting. BP uses deterministic seed 0 and randomized seeds 1 to 5, as stated in the article.
+The verifier independently recomputes the recorded witness costs and the twelve MDS
+conditions; checks pair-bound and census records for consistency; reconstructs the
+binary maps from the six matrix definitions and evaluates all 8,004 gate lists;
+checks actual dependency depth, best/direct certificates and the validity and count
+arithmetic of normalized RD lines. It verifies recorded certificates; exhaustive
+lower-bound/census computation and exhaustive RD completeness require full reproduction
+below. The GitHub Actions workflow runs the offline verifier on push and pull request.
 
-Xiang upstream: https://github.com/xiangzejun/Optimizing_Implementations_of_Linear_Layers
+## Reproduce all experiments (Linux / WSL2 Ubuntu)
 
-The supplied driver patch records upstream commit `e44d48c09365214157b261111fc65e0523349a89`. Apply it to a separately obtained upstream checkout and build with `-DCHOICE=999 -DSEED=1 -DTHREAD_NUM=1`. Configure its input/output files for the matrix under test. `bash code/run_xiang.sh /absolute/path/to/xiang_build` expects six preconfigured binaries named `xiang_AES`, `xiang_YM-C4`, etc.; it allows 600 seconds for each. Original time budgets do not guarantee the same number of iterations on another machine.
-
-Published SLP source: https://github.com/rub-hgi/shorter_linear_slps_for_mds_matrices (commit `1de21b4ea01676c1bb8fb6632a7358884911e952`). `verify_external_slps.py` is an optional historical importer requiring the external repositories and original JSON circuits explicitly as arguments. `select_best_slp.py <supplementary-directory> <external-root>` is likewise optional and requires both upstream repositories; it is not part of the self-contained verification path. Third-party code is not silently bundled or relicensed.
-
-## Functional Verilog
+Requirements: Python 3.12, its venv module, pip, a C++17-capable GCC compiler, and
+network access to install the pinned dependencies. Linux/WSL is required for the
+separate child-process RSS measurement. Liberation Serif is recommended for figure
+typography. Start at the repository root:
 
 ```bash
-python3 code/gen_rtl.py data/rtl data/slp/best
-cd data/rtl
-iverilog -g2012 -o sim aes_fwd_slp.v tb_aes_fwd_slp.v
-vvp sim
+bash run_reproduction.sh
 ```
 
-A successful simulation prints `PASS`. Each map has 32 unit vectors and 2000 pseudorandom vectors; the bidirectional maps include both modes. Simulation is optional and is not synthesis.
+The script creates a dedicated .venv, compiles the C++ programs, reproduces the
+independent field enumeration, certificate and SLP/RD experiments, saves the fresh
+environment and generates plots in **reproduced_results/**. Captured results/ remain
+untouched. Runtime varies; the full search can take several minutes or longer.
+On Windows, the quick offline check works natively; run full reproduction from WSL
+instead of directly in PowerShell. See [full setup instructions](docs/REPRODUCIBILITY.md).
 
-## Figures and conventions
+To regenerate figures from the **captured** numerical data without repeating searches:
 
 ```bash
-python3 code/make_figures.py data figures
+# After installing requirements.txt in an isolated Python environment:
+python scripts/reproduce_figures.py
 ```
 
-Field element bit i is the coefficient of x^i. Circulant convention: `C[i][j] = u[(j-i) % 4]`. Binary input bit `8j+t` is bit t of word j. Direct cost is `wt(binary_matrix) - 32`; SLP cost counts two-input XOR instructions. Depth counts dependencies, not nanoseconds.
+Outputs go to reproduced_figures/. Exact final manuscript figure artwork is supplied
+in [figures/](figures/README.md), and the original generic Figure 1 plotting routine
+is provided separately; regenerated typography and PDF metadata may differ.
 
-No figure or table should be regenerated from changed data without checking the corresponding statement in the article.
+## Source and evidence
+
+| Path | Contents |
+| --- | --- |
+| source/src/core.cpp | Field arithmetic, original sorted joint certificate, exact census and validation |
+| source/linear_certificate.cpp | Two-pass admissible pair cost and monomial-first certificate |
+| source/pair_audit.cpp | Matched pair-kernel measurements; not end-to-end speedup |
+| source/independent_audit.py | Independent polynomial sieve, cost table, minor and census audit |
+| source/symbolic_audit.py | Symbolic 69 minors, 16 distinct polynomials, cubic checks |
+| source/matched_slp.py | Six matrices, identical forward/inverse schedules, circuit and RD verification |
+| results/linear_certificates.csv | Per-basis exact certificates |
+| results/independent_audit.json | Independent verification summary |
+| results/matched_slp_runs.csv | 8,004 run records |
+| results/matched_matrix_summary.csv | Best counts/depths, RD pairs and triples |
+| results/certificates/ | Compressed gate lists, direct/best circuits, RD lines, Verilog and testbenches |
+| figure_reproduction/ | Plotted data, literature benchmark input, plotting scripts |
+| archived_windows_results/ | Earlier experiments; provenance only |
+| Supplementary_Notes_S1_S2.pdf | Minor orbits and evidence classes (LaTeX source included) |
+
+The independent Python implementation verifies reference witnesses and explicitly excludes
+cheaper feasible pairs in the exceptional basis; the new C++ algorithm constructs
+witnesses independently of the reference. The two-pass pair cost takes O(2^n) comparisons
+after element-cost preprocessing and one inversion; the full feasibility search is not
+claimed linear. Timing and process peak RSS depend on the machine and environment.
+No physical hardware timing or area claim is made.
+
+## Matched circuit results
+
+Best recorded two-input XOR instruction counts (heuristic SLP results, not exact
+unrestricted circuit minima):
+
+| Matrix | Forward | Inverse |
+| --- | ---: | ---: |
+| AES | 108 | 165 |
+| YM-C4 | 100 | 194 |
+| YM-C4d | 116 | 207 |
+| LS16 | 116 | 206 |
+| YM-C4s | 98 | 158 |
+| HAD-I | 101 | 101 |
+
+See the actual CSV and per-gate certificates for depth, configurations, and RD counts.
+Older Windows output contains a one-input statistic formerly labelled RD. It is retained
+for provenance only and must not be interpreted as related differentials; consult
+the revised results/ instead.
+
+## Optional HDL
+
+- bash run_hdl_tests.sh: Icarus Verilog basis-vector testbenches.
+- bash run_generic_synthesis.sh: generic Yosys logical synthesis statistics.
+
+These optional tools were not available during the recorded audit, so no HDL simulation or
+ASIC/FPGA synthesis measurements are claimed. Target-specific comparisons require a
+specified device/library and identical timing constraints.
+
+## Figures
+
+![Matched forward XOR-count versus logic-depth results](figures/fig_pareto.png)
+
+The original figure designs and numerical coordinates are retained.
+
+## Citation and version
+
+Cite this software with the metadata in [CITATION.cff](CITATION.cff), and cite the
+associated revised manuscript under the title above once publication details are
+available. No publication DOI is assigned here. The release tag proposed for this
+artifact is v2.0-revised. See [CHANGELOG.md](CHANGELOG.md).
+
+Repository destination: https://github.com/javohirjon1992/CircMDSMatrix
+
+No new public reuse license has been assigned in this package; the authors should
+confirm the applicable license before public release. Publication and release status
+are not asserted by the prepared files.

@@ -1,0 +1,132 @@
+﻿Parameter,Actual value
+project.project,Access-2026-59258
+project.researcher,
+project.institution,
+project.experiment_notes,
+project.degree_min,4
+project.degree_max,16
+project.census_cutoff,16
+project.compiler,<experiment-root>\.tools\mingw64\bin\g++.exe
+project.compiler_flags,"[""-O3"", ""-std=c++17""]"
+project.seed,20261218
+project.selected_paar_restarts,60
+project.depth_study_caps,"[2, 3, 4, 5, 6, null]"
+project.depth_study_restarts_per_cap,100
+project.distance_guided_restarts,5
+project.census_paar_restarts,10
+project.aes_like_roundtrips,10000
+project.run_independent_census_minor_check,True
+project.run_census_circuits,True
+project.run_rd,True
+project.run_aes_like,True
+project.manual_environment_notes,
+project.external_verified_slp_directory,external_slp
+project.matrices,"[{""name"": ""AES"", ""polynomial"": ""0x11B"", ""row"": [""0x02"", ""0x03"", ""0x01"", ""0x01""], ""kind"": ""circulant""}, {""name"": ""YM-C4"", ""polynomial"": ""0x14D"", ""row"": [""0x01"", ""0x01"", ""0x02"", ""0xA4""], ""kind"": ""circulant""}, {""name"": ""YM-C4d"", ""polynomial"": ""0x187"", ""row"": [""0x01"", ""0x01"", ""0x04"", ""0xC3""], ""kind"": ""circulant""}, {""name"": ""LS16"", ""polynomial"": ""0x1C3"", ""row"": [""0x01"", ""0x01"", ""0x02"", ""0x91""], ""kind"": ""circulant""}, {""name"": ""YM-C4s"", ""polynomial"": ""0x1C3"", ""row"": [""0x01"", ""0x02"", ""0x02"", ""0x03""], ""kind"": ""circulant""}, {""name"": ""HAD-I"", ""polynomial"": ""0x165"", ""row"": [""0x01"", ""0x02"", ""0xB2"", ""0xB0""], ""kind"": ""hadamard""}]"
+hardware.os,Windows-11-10.0.26100-SP0
+hardware.os_name,Windows
+hardware.os_release,11
+hardware.os_version,10.0.26100
+hardware.architecture,AMD64
+hardware.python_executable,<experiment-root>\.venv\Scripts\python.exe
+hardware.python_version,3.12.10
+hardware.python_build,"('tags/v3.12.10:0cc8128', 'Apr  8 2025 12:21:36')"
+hardware.python_implementation,CPython
+hardware.python_prefix,<experiment-root>\.venv
+hardware.python_base_prefix,<experiment-root>\.tools\python312
+hardware.isolated_venv,True
+hardware.numpy,2.3.5
+hardware.matplotlib,3.10.8
+hardware.psutil,7.2.2
+hardware.physical_cores,8
+hardware.logical_processors,8
+hardware.ram_bytes,16793526272
+hardware.ram_gib,15.64
+hardware.cpu_model,Intel(R) Core(TM) Ultra 7 256V
+hardware.gpu.Name,Intel(R) Arc(TM) 140V GPU (8GB)
+hardware.gpu.DriverVersion,32.0.101.7026
+hardware.gpu.AdapterRAM,2147479552
+hardware.clock_MHz_observed.current,2200.0
+hardware.clock_MHz_observed.min,0.0
+hardware.clock_MHz_observed.max,2200.0
+hardware.windows_cpu.Name,Intel(R) Core(TM) Ultra 7 256V
+hardware.windows_cpu.Manufacturer,GenuineIntel
+hardware.windows_cpu.NumberOfCores,8
+hardware.windows_cpu.NumberOfLogicalProcessors,8
+hardware.windows_cpu.MaxClockSpeed,2200
+hardware.windows_cpu.CurrentClockSpeed,2200
+hardware.windows_cpu.L2CacheSize,14336
+hardware.windows_cpu.L3CacheSize,12288
+hardware.nominal_max_clock_MHz,2200
+hardware.windows_os.Caption,Майкрософт Windows 11 Корпоративная LTSC
+hardware.windows_os.Version,10.0.26100
+hardware.windows_os.BuildNumber,26100
+hardware.windows_os.OSArchitecture,64-bit
+compiler.path,<experiment-root>\.tools\mingw64\bin\g++.exe
+compiler.flags,"[""-O3"", ""-std=c++17""]"
+compiler.version,"g++.exe (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 14.2.0
+Copyright (C) 2024 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE."
+compiler.target,x86_64-w64-mingw32
+compiler.fullversion,14.2.0
+summary.mode,full
+summary.survey.total,8795
+summary.survey.certified,8795
+summary.survey.c2_equal,8794
+summary.survey.trinomials,31
+summary.survey.reference_mismatched_fields,0
+summary.validation.all.checked,5699185
+summary.validation.all.mds,3534140
+summary.validation.all.violations,0
+summary.validation.all.tight_k0,264
+summary.validation.all.tight_k1,320
+summary.validation.all.tight_k2,172
+summary.validation.all.minimizers,268
+summary.validation.degree8.checked,6184
+summary.validation.degree8.mds,2540
+summary.validation.degree8.violations,0
+summary.validation.degree8.tight_k0,112
+summary.validation.degree8.tight_k1,112
+summary.validation.degree8.tight_k2,92
+summary.validation.degree8.minimizers,92
+summary.validation.criterion_pairs,1966080
+summary.validation.criterion_disagreements,0
+summary.validation.criterion_mds_pairs_per_basis,[62496]
+summary.seconds.survey,41.05627039994579
+summary.seconds.validation,0.7227057999698445
+summary.seconds.selected,19.800951899960637
+summary.seconds.census,67.79631060000975
+summary.seconds.total,135.325717800064
+summary.symbolic.minors,69
+summary.symbolic.distinct,16
+summary.criterion_nonredundancy.valid_pairs,62496
+summary.criterion_nonredundancy.unique_violation_counts.a!=0,252
+summary.criterion_nonredundancy.unique_violation_counts.b!=0,252
+summary.criterion_nonredundancy.unique_violation_counts.a!=1,254
+summary.criterion_nonredundancy.unique_violation_counts.b!=1,254
+summary.criterion_nonredundancy.unique_violation_counts.a!=b,254
+summary.criterion_nonredundancy.unique_violation_counts.ab!=1,252
+summary.criterion_nonredundancy.unique_violation_counts.a!=b^2,252
+summary.criterion_nonredundancy.unique_violation_counts.b!=a^2,252
+summary.criterion_nonredundancy.unique_violation_counts.Q1!=0,252
+summary.criterion_nonredundancy.unique_violation_counts.Q2!=0,252
+summary.criterion_nonredundancy.unique_violation_counts.Q3!=0,252
+summary.criterion_nonredundancy.unique_violation_counts.Q4!=0,252
+summary.rd4_bruteforce,brute force pairs = 720
+summary.selected.aes_kat,69c4e0d86a7b0430d8cdb78070b4c55a
+summary.selected.rd4_pairs,720
+summary.selected.matrices,6
+summary.selected.slp_runs,4002
+summary.selected.external_circuits,0
+summary.selected.truncated_active_sboxes,"[1, 5, 9, 25, 26, 30, 34, 50, 51, 55]"
+summary.census.independent_minor_checks,2540
+summary.census.slp_census_rows,2540
+summary.census.det_pearson,0.3048938990201836
+summary.census.best_pearson,0.29569645819164847
+summary.census.min_paar_det,98
+summary.census.min_paar_best,98
+summary.census.census_seed_count,10
+summary.plots,generated
+verification.status,PASS
+verification.article_exact_baseline_complete,True
+verification.original_BP_and_Xiang_reproduced,False

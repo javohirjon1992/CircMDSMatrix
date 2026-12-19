@@ -1,0 +1,14 @@
+independent degree 4 3
+independent degree 5 6
+independent degree 7 18
+independent degree 6 9
+independent degree 8 30
+independent degree 9 56
+independent degree 10 99
+independent degree 11 186
+independent degree 12 335
+independent degree 13 630
+independent degree 14 1161
+independent degree 15 2182
+independent degree 16 4080
+{'bases': 8795, 'exact_certified': 8795, 'equal_c2': 8794, 'trinomials': 31, 'criterion_pairs': 1966080, 'canonical': 6184, 'mds_classes': 2540, 'reciprocal_cost_histograms': True, 'mono_exceptions_verified': True}

@@ -1,0 +1,106 @@
+{
+  "utc_timestamp": "2026-12-18T08:01:04.429321+00:00",
+  "os": "Windows-11-10.0.26100-SP0",
+  "architecture": "AMD64",
+  "logical_cpus": 8,
+  "processor": "Intel64 Family 6 Model 189 Stepping 1, GenuineIntel",
+  "hardware": {
+    "cpu": "{\"Name\":\"Intel(R) Core(TM) Ultra 7 256V\",\"NumberOfCores\":8,\"NumberOfLogicalProcessors\":8,\"MaxClockSpeed\":2200}",
+    "ram": "{\"TotalPhysicalMemory\":16793526272}",
+    "gpu": "{\"Name\":\"Intel(R) Arc(TM) 140V GPU (8GB)\",\"AdapterRAM\":2147479552,\"DriverVersion\":\"32.0.101.7026\"}",
+    "physical_cores": 8,
+    "ram_bytes": 16793526272,
+    "cpu_frequency_MHz_observed": {
+      "current": 2200.0,
+      "min": 0.0,
+      "max": 2200.0
+    },
+    "gpu_nvidia": ""
+  },
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "compiler": "<experiment-root>\\.tools\\mingw64\\bin\\g++.exe",
+  "compiler_version": "g++.exe (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 14.2.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+  "compiler_flags": [
+    "-O3",
+    "-std=c++17"
+  ],
+  "source_hashes": {
+    "src\\bf.c": "02a9b1f08ac3b42a0e98f88cfe68f8f81b0349dcdc2793a6d3fcfd8e62e857ec",
+    "src\\circuits.py": "0422d1ae56c760a64a163ce30ae803bcc0465af6ecb0367f2e66eaf7a6ef1fdb",
+    "src\\core.cpp": "cf38983a989c31851fa5c428096419fe3761a9883e8ab7b8919a308d200a434e",
+    "src\\field.py": "74e03cd80f26951c3d2534a64429f73e8644d4cce8da71b144fc46b5669988e2",
+    "src\\mul16.h": "bb88033bf393dc43154b5beb23a2acd82afcad090a08457e085b73ec3681381e",
+    "src\\plots.py": "fef314d07db49b16cf442db0342a6e6cc0e8ad83fad5ce27194cc1ba181eaea6",
+    "src\\symbolic.py": "a7ba9491aab62958fe1c0723a1cdb91c221197eb827de0a730f309bf85926836",
+    "run.py": "74c6391789cea3cabb506950527209b9a5650d1a65466ccd04d0e48f18b50a92"
+  },
+  "manual_notes": "",
+  "project": "Access-2026-59258",
+  "researcher": "",
+  "institution": "",
+  "actual_hardware_structured": {
+    "os": "Windows-11-10.0.26100-SP0",
+    "os_name": "Windows",
+    "os_release": "11",
+    "os_version": "10.0.26100",
+    "architecture": "AMD64",
+    "python_executable": "<experiment-root>\\.venv\\Scripts\\python.exe",
+    "python_version": "3.12.10",
+    "python_build": [
+      "tags/v3.12.10:0cc8128",
+      "Apr  8 2025 12:21:36"
+    ],
+    "python_implementation": "CPython",
+    "python_prefix": "<experiment-root>\\.venv",
+    "python_base_prefix": "<experiment-root>\\.tools\\python312",
+    "isolated_venv": true,
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8",
+    "psutil": "7.2.2",
+    "physical_cores": 8,
+    "logical_processors": 8,
+    "ram_bytes": 16793526272,
+    "ram_gib": 15.64,
+    "cpu_model": "Intel(R) Core(TM) Ultra 7 256V",
+    "gpu": {
+      "Name": "Intel(R) Arc(TM) 140V GPU (8GB)",
+      "DriverVersion": "32.0.101.7026",
+      "AdapterRAM": 2147479552
+    },
+    "clock_MHz_observed": {
+      "current": 2200.0,
+      "min": 0.0,
+      "max": 2200.0
+    },
+    "windows_cpu": {
+      "Name": "Intel(R) Core(TM) Ultra 7 256V",
+      "Manufacturer": "GenuineIntel",
+      "NumberOfCores": 8,
+      "NumberOfLogicalProcessors": 8,
+      "MaxClockSpeed": 2200,
+      "CurrentClockSpeed": 2200,
+      "L2CacheSize": 14336,
+      "L3CacheSize": 12288
+    },
+    "nominal_max_clock_MHz": 2200,
+    "windows_os": {
+      "Caption": "Майкрософт Windows 11 Корпоративная LTSC",
+      "Version": "10.0.26100",
+      "BuildNumber": "26100",
+      "OSArchitecture": "64-bit"
+    }
+  },
+  "resolved_compiler": {
+    "path": "<experiment-root>\\.tools\\mingw64\\bin\\g++.exe",
+    "flags": [
+      "-O3",
+      "-std=c++17"
+    ],
+    "version": "g++.exe (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 14.2.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+    "target": "x86_64-w64-mingw32",
+    "fullversion": "14.2.0"
+  },
+  "isolated_venv": true,
+  "pipeline_source_sha256": "53f2314f2eb16a5417468e27bcbd60255854908f680fc49940a43469a2f2bc6b"
+}

@@ -1,0 +1,13 @@
+{
+  "n": 2540,
+  "both_better_det": 53,
+  "both_better_best": 66,
+  "minimum_direct_xor": 128,
+  "direct_min_rows": 8,
+  "direct_min_det_range": [
+    114,
+    116
+  ],
+  "min_det_xor": 98,
+  "min_best_xor": 98
+}

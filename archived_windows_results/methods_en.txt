@@ -1,0 +1,10 @@
+All calculations reported by this run were performed on Intel(R) Core(TM) Ultra 7 256V (8 physical cores, 8 logical processors; reported maximum CPU frequency: 2200 MHz, if detected; RAM: 15.64 GiB) under Windows-11-10.0.26100-SP0. The exact arithmetic and census code was compiled with g++.exe (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 14.2.0 using -O3 -std=c++17. The independent field-minor tests, related-differential enumeration, and reimplemented Paar-style / distance-guided circuit heuristics used Python 3.12.10 and NumPy 2.3.5. The experiment configuration and source hashes are supplied alongside the generated data. Mode: full. The C++ compiler flags do not describe the Python heuristics. No measured ASIC/FPGA timing, area or power is claimed.
+
+AES: verified forward optimizer runs {'paar': 661, 'distance': 6}; independent AES-topology round trips 10000/10000.
+YM-C4: verified forward optimizer runs {'paar': 661, 'distance': 6}; independent AES-topology round trips 10000/10000.
+YM-C4d: verified forward optimizer runs {'paar': 661, 'distance': 6}; independent AES-topology round trips 10000/10000.
+LS16: verified forward optimizer runs {'paar': 661, 'distance': 6}; independent AES-topology round trips 10000/10000.
+YM-C4s: verified forward optimizer runs {'paar': 661, 'distance': 6}; independent AES-topology round trips 10000/10000.
+HAD-I: verified forward optimizer runs {'paar': 661, 'distance': 6}; independent AES-topology round trips 10000/10000.
+
+IMPORTANT: this describes the actual new run, not the historical experiments. Distance-guided is not the original Boyar–Peralta or Xiang. Any imported external circuits must be documented with their real optimizer version and budget.

@@ -1,2 +1,0 @@
-alignment: T4 % 64 = 0, T1 % 64 = 0, HI % 64 = 0, LO % 64 = 0
-all variants cross-checked on 100000 random columns per matrix

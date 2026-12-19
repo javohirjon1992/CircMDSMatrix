@@ -1,0 +1,34 @@
+module testbench; reg [31:0] x; wire [31:0] y; mds_YM_C4s_inverse_best dut(x,y); integer i; initial begin
+x=32'h00000001; #1; if(y!==32'h54fdc58d) $fatal(1,"basis 0");
+x=32'h00000002; #1; if(y!==32'ha83949d9) $fatal(1,"basis 1");
+x=32'h00000004; #1; if(y!==32'h93729271) $fatal(1,"basis 2");
+x=32'h00000008; #1; if(y!==32'he5e4e7e2) $fatal(1,"basis 3");
+x=32'h00000010; #1; if(y!==32'h090b0d07) $fatal(1,"basis 4");
+x=32'h00000020; #1; if(y!==32'h12161a0e) $fatal(1,"basis 5");
+x=32'h00000040; #1; if(y!==32'h242c341c) $fatal(1,"basis 6");
+x=32'h00000080; #1; if(y!==32'h48586838) $fatal(1,"basis 7");
+x=32'h00000100; #1; if(y!==32'hfdc58d54) $fatal(1,"basis 8");
+x=32'h00000200; #1; if(y!==32'h3949d9a8) $fatal(1,"basis 9");
+x=32'h00000400; #1; if(y!==32'h72927193) $fatal(1,"basis 10");
+x=32'h00000800; #1; if(y!==32'he4e7e2e5) $fatal(1,"basis 11");
+x=32'h00001000; #1; if(y!==32'h0b0d0709) $fatal(1,"basis 12");
+x=32'h00002000; #1; if(y!==32'h161a0e12) $fatal(1,"basis 13");
+x=32'h00004000; #1; if(y!==32'h2c341c24) $fatal(1,"basis 14");
+x=32'h00008000; #1; if(y!==32'h58683848) $fatal(1,"basis 15");
+x=32'h00010000; #1; if(y!==32'hc58d54fd) $fatal(1,"basis 16");
+x=32'h00020000; #1; if(y!==32'h49d9a839) $fatal(1,"basis 17");
+x=32'h00040000; #1; if(y!==32'h92719372) $fatal(1,"basis 18");
+x=32'h00080000; #1; if(y!==32'he7e2e5e4) $fatal(1,"basis 19");
+x=32'h00100000; #1; if(y!==32'h0d07090b) $fatal(1,"basis 20");
+x=32'h00200000; #1; if(y!==32'h1a0e1216) $fatal(1,"basis 21");
+x=32'h00400000; #1; if(y!==32'h341c242c) $fatal(1,"basis 22");
+x=32'h00800000; #1; if(y!==32'h68384858) $fatal(1,"basis 23");
+x=32'h01000000; #1; if(y!==32'h8d54fdc5) $fatal(1,"basis 24");
+x=32'h02000000; #1; if(y!==32'hd9a83949) $fatal(1,"basis 25");
+x=32'h04000000; #1; if(y!==32'h71937292) $fatal(1,"basis 26");
+x=32'h08000000; #1; if(y!==32'he2e5e4e7) $fatal(1,"basis 27");
+x=32'h10000000; #1; if(y!==32'h07090b0d) $fatal(1,"basis 28");
+x=32'h20000000; #1; if(y!==32'h0e12161a) $fatal(1,"basis 29");
+x=32'h40000000; #1; if(y!==32'h1c242c34) $fatal(1,"basis 30");
+x=32'h80000000; #1; if(y!==32'h38485868) $fatal(1,"basis 31");
+$display("PASS"); $finish; end endmodule

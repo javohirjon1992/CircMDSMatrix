@@ -1,0 +1,43 @@
+matrix,direction,series,xor,depth
+AES,inverse,Paar front,165,7
+AES,inverse,Paar front,167,6
+AES,inverse,Paar front,178,5
+AES,inverse,Distance-guided,168,8
+AES,inverse,Distance-guided,169,8
+AES,inverse,Distance-guided,169,9
+AES,inverse,Distance-guided,170,8
+AES,inverse,Paar deterministic,170,6
+YM-C4,inverse,Paar front,197,6
+YM-C4,inverse,Paar front,202,5
+YM-C4,inverse,Distance-guided,194,7
+YM-C4,inverse,Distance-guided,195,6
+YM-C4,inverse,Distance-guided,197,6
+YM-C4,inverse,Distance-guided,197,7
+YM-C4,inverse,Distance-guided,198,7
+YM-C4,inverse,Paar deterministic,206,6
+YM-C4d,inverse,Paar front,207,5
+YM-C4d,inverse,Distance-guided,212,5
+YM-C4d,inverse,Distance-guided,218,5
+YM-C4d,inverse,Distance-guided,219,5
+YM-C4d,inverse,Distance-guided,222,5
+YM-C4d,inverse,Distance-guided,223,5
+YM-C4d,inverse,Paar deterministic,217,5
+LS16,inverse,Paar front,206,5
+LS16,inverse,Distance-guided,212,5
+LS16,inverse,Distance-guided,212,6
+LS16,inverse,Distance-guided,218,5
+LS16,inverse,Distance-guided,219,5
+LS16,inverse,Distance-guided,222,5
+LS16,inverse,Distance-guided,224,5
+LS16,inverse,Paar deterministic,206,5
+YM-C4s,inverse,Paar front,158,6
+YM-C4s,inverse,Paar front,162,5
+YM-C4s,inverse,Distance-guided,158,6
+YM-C4s,inverse,Paar deterministic,158,6
+HAD-I,inverse,Paar front,101,5
+HAD-I,inverse,Paar front,102,4
+HAD-I,inverse,Distance-guided,102,5
+HAD-I,inverse,Distance-guided,103,4
+HAD-I,inverse,Distance-guided,103,5
+HAD-I,inverse,Distance-guided,104,5
+HAD-I,inverse,Paar deterministic,103,4

@@ -1,0 +1,60 @@
+\begin{table*}[t]
+\caption{Recomputed exact degree survey.}
+\label{tab:lab_degrees}
+\centering\small
+\begin{tabular}{lrrrrrrrr}
+\toprule
+$n$ & Bases & $\Sigma_{min}$ low & $\Sigma_{min}$ high & $X_d$ low & $X_d$ high & $=c_2$ & Cert. & Tri. \\
+\midrule
+4 & 3 & 3 & 8 & 60 & 80 & 2 & 3 & 2 \\
+5 & 6 & 3 & 8 & 72 & 92 & 6 & 6 & 2 \\
+6 & 9 & 3 & 9 & 84 & 108 & 9 & 9 & 3 \\
+7 & 18 & 3 & 12 & 96 & 132 & 18 & 18 & 4 \\
+8 & 30 & 8 & 14 & 128 & 152 & 30 & 30 & 0 \\
+9 & 56 & 3 & 16 & 120 & 172 & 56 & 56 & 4 \\
+10 & 99 & 3 & 18 & 132 & 192 & 99 & 99 & 2 \\
+11 & 186 & 3 & 21 & 144 & 216 & 186 & 186 & 2 \\
+12 & 335 & 3 & 22 & 156 & 232 & 335 & 335 & 4 \\
+13 & 630 & 8 & 27 & 188 & 264 & 630 & 630 & 0 \\
+14 & 1161 & 3 & 27 & 180 & 276 & 1161 & 1161 & 2 \\
+15 & 2182 & 3 & 33 & 192 & 312 & 2182 & 2182 & 6 \\
+16 & 4080 & 9 & 33 & 228 & 324 & 4080 & 4080 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\caption{Recomputed related-differential counts.}
+\label{tab:lab_rd}
+\centering\small
+\begin{tabular}{lrrr}
+\toprule
+Matrix & $f$ & Pairs & Triples \\
+\midrule
+AES & 0x11b & 9180 & 3060 \\
+YM-C4 & 0x14d & 6120 & 2040 \\
+YM-C4d & 0x187 & 6120 & 2040 \\
+LS16 & 0x1c3 & 6120 & 2040 \\
+YM-C4s & 0x1c3 & 9180 & 3060 \\
+HAD-I & 0x165 & 3060 & 1020 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\caption{Verified circuit upper bounds for this run.}
+\label{tab:lab_slp}
+\centering\small
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Matrix & $f$ & $X_d$ & $X_d^{-1}$ & Paar det. & Paar best & Distance-guided & Best SLP & Depth \\
+\midrule
+AES & 0x11b & 152 & 440 & 108 & 108 & 108 & 108 & 3 \\
+YM-C4 & 0x14d & 148 & 484 & 101 & 100 & 100 & 100 & 4 \\
+YM-C4d & 0x187 & 128 & 436 & 116 & 116 & 116 & 116 & 3 \\
+LS16 & 0x1c3 & 128 & 436 & 116 & 116 & 116 & 116 & 3 \\
+YM-C4s & 0x1c3 & 156 & 412 & 102 & 98 & 98 & 98 & 4 \\
+HAD-I & 0x165 & 160 & 160 & 103 & 101 & 102 & 101 & 5 \\
+\bottomrule
+\end{tabular}
+\end{table*}

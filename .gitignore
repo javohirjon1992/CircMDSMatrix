@@ -1,0 +1,26 @@
+# Isolated environments and generated local artifacts
+.venv/
+venv/
+build/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+reproduced_results/
+reproduced_figures/
+synthesis_logs/
+*.exe
+*.o
+*.obj
+*.pyc
+*.tmp
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+.vscode/
+.idea/

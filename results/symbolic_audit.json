@@ -1,0 +1,24 @@
+{
+  "minors": 69,
+  "distinct": 16,
+  "cubic_linear_factor_tests": 24,
+  "all_nonzero": true,
+  "polynomial_multiplicities": {
+    "1": 8,
+    "a": 4,
+    "b": 4,
+    "b+1": 4,
+    "ab+1": 8,
+    "a+b^2": 4,
+    "a+1": 4,
+    "a+b": 8,
+    "a^2+b": 4,
+    "a^2+1": 2,
+    "b^2+1": 2,
+    "a^2+ab^2+a+1": 4,
+    "a^2+b^3+b+1": 4,
+    "a^3+a+b^2+1": 4,
+    "a^2b+b^2+b+1": 4,
+    "a^4+b^4": 1
+  }
+}

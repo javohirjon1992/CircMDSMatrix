@@ -1,0 +1,7 @@
+matrix,forward_min,inverse_min,total_separate,forward_depth,inverse_depth,rd_pairs,rd_triples,mds,mds_inverse,differential_branch,linear_branch,basis_checks,random_roundtrips
+AES,108,165,273,3,7,9180,3060,True,True,5,5,32,10000
+YM-C4,100,194,294,4,7,6120,2040,True,True,5,5,32,10000
+YM-C4d,116,207,323,3,5,6120,2040,True,True,5,5,32,10000
+LS16,116,206,322,3,5,6120,2040,True,True,5,5,32,10000
+YM-C4s,98,158,256,4,6,9180,3060,True,True,5,5,32,10000
+HAD-I,101,101,202,5,5,3060,1020,True,True,5,5,32,10000

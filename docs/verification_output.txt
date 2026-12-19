@@ -1,0 +1,9 @@
+PASS: 8,795 witness costs and 12 MDS conditions; 8,794 pair-bound equalities; 31 trinomials; 2,540 census rows.
+PASS: AES: 1,334 circuits, direct/best witnesses and normalized RD lines.
+PASS: YM-C4: 1,334 circuits, direct/best witnesses and normalized RD lines.
+PASS: YM-C4d: 1,334 circuits, direct/best witnesses and normalized RD lines.
+PASS: LS16: 1,334 circuits, direct/best witnesses and normalized RD lines.
+PASS: YM-C4s: 1,334 circuits, direct/best witnesses and normalized RD lines.
+PASS: HAD-I: 1,334 circuits, direct/best witnesses and normalized RD lines.
+PASS: all 8,004 SLPs revalidated from gate lists and regenerated binary matrices.
+Note: full lower-bound enumeration and exhaustive RD completeness checks use run_reproduction.sh.

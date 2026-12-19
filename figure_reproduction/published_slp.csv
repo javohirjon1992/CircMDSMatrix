@@ -1,0 +1,5 @@
+matrix,xor,depth,reference
+AES,97,8,Kranz et al. 2017
+AES,92,6,Xiang et al. 2020
+LS16,112,5,Kranz et al. 2017
+LS16,121,11,Xiang et al. 2020

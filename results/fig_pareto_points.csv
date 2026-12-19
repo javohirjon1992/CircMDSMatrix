@@ -1,0 +1,29 @@
+matrix,direction,series,xor,depth
+AES,forward,Paar front,108,3
+AES,forward,Distance-guided,108,3
+AES,forward,Paar deterministic,108,3
+AES,forward,Published SLP,97,8
+AES,forward,Published SLP,92,6
+YM-C4,forward,Paar front,100,4
+YM-C4,forward,Distance-guided,100,4
+YM-C4,forward,Paar deterministic,101,4
+YM-C4d,forward,Paar front,116,3
+YM-C4d,forward,Distance-guided,116,3
+YM-C4d,forward,Distance-guided,117,3
+YM-C4d,forward,Paar deterministic,116,3
+LS16,forward,Paar front,116,3
+LS16,forward,Distance-guided,116,3
+LS16,forward,Distance-guided,117,3
+LS16,forward,Paar deterministic,116,3
+LS16,forward,Published SLP,112,5
+LS16,forward,Published SLP,121,11
+YM-C4s,forward,Paar front,98,4
+YM-C4s,forward,Distance-guided,98,4
+YM-C4s,forward,Paar deterministic,102,5
+HAD-I,forward,Paar front,101,5
+HAD-I,forward,Paar front,102,4
+HAD-I,forward,Distance-guided,102,5
+HAD-I,forward,Distance-guided,103,4
+HAD-I,forward,Distance-guided,103,5
+HAD-I,forward,Distance-guided,104,5
+HAD-I,forward,Paar deterministic,103,4

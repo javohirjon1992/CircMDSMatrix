@@ -1,6 +1,0 @@
-AES {'polynomial': '0x11B', 'family': 'circulant', 'related_differentials': 255, 'patterns_with_solutions': 1, 'example': '01 01 01 01'}
-YM-C4 {'polynomial': '0x14D', 'family': 'circulant', 'related_differentials': 1020, 'patterns_with_solutions': 4, 'example': '00 00 00 01'}
-YM-C4d {'polynomial': '0x187', 'family': 'circulant', 'related_differentials': 1020, 'patterns_with_solutions': 4, 'example': '00 00 00 01'}
-LS16 {'polynomial': '0x1C3', 'family': 'circulant', 'related_differentials': 1020, 'patterns_with_solutions': 4, 'example': '00 00 00 01'}
-YM-C4s {'polynomial': '0x1C3', 'family': 'circulant', 'related_differentials': 3060, 'patterns_with_solutions': 12, 'example': '00 00 00 01'}
-HAD-I {'polynomial': '0x165', 'family': 'hadamard', 'related_differentials': 67575, 'patterns_with_solutions': 17, 'example': '00 00 00 01'}

@@ -1,0 +1,853 @@
+{
+  "timestamp": "2026-12-18T13:03:19.342821+05:00",
+  "mode": "full",
+  "baseline_configuration": true,
+  "status": "PASS",
+  "article_exact_baseline_complete": true,
+  "original_BP_and_Xiang_reproduced": false,
+  "limitations": [
+    "Original Boyar–Peralta and Xiang implementations/runs were not supplied. New distance-guided upper bounds must not be relabelled as original results.",
+    "Exact algebra, RD and all included heuristic/functional tests are newly generated.",
+    "No physical hardware area/power measurements; nominal clock is not a fixed runtime measurement."
+  ],
+  "checks": [
+    {
+      "check": "exists summary.json",
+      "actual": "summary.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "exists environment.json",
+      "actual": "environment.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "exists config_used.json",
+      "actual": "config_used.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "exists per_basis_minima.csv",
+      "actual": "per_basis_minima.csv",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "exists degree_summary.csv",
+      "actual": "degree_summary.csv",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "exists validation.csv",
+      "actual": "validation.csv",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "exists criterion8.csv",
+      "actual": "criterion8.csv",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "exists census8.csv",
+      "actual": "census8.csv",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "exists symbolic_69_minors.csv",
+      "actual": "symbolic_69_minors.csv",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "exists report.md",
+      "actual": "report.md",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "exists methods_en.txt",
+      "actual": "methods_en.txt",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "exists paper_tables.tex",
+      "actual": "paper_tables.tex",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "exists Q_linear_factor_certificate.csv",
+      "actual": "Q_linear_factor_certificate.csv",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "exists fig_bounds.pdf",
+      "actual": "fig_bounds.pdf",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "exists fig_bounds.png",
+      "actual": "fig_bounds.png",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "exists preflight.json",
+      "actual": "preflight.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "exists pip_freeze.txt",
+      "actual": "pip_freeze.txt",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "all four cubic polynomials lack affine-linear factors",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "check": "symbolic minor count",
+      "actual": 69,
+      "expected": 69,
+      "pass": true
+    },
+    {
+      "check": "symbolic distinct minors",
+      "actual": 16,
+      "expected": 16,
+      "pass": true
+    },
+    {
+      "check": "criterion decisions",
+      "actual": 1966080,
+      "expected": 1966080,
+      "pass": true
+    },
+    {
+      "check": "criterion disagreements",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "check": "lower bound violations",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "check": "survey compared field mismatches",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "check": "all survey witnesses certified",
+      "actual": 8795,
+      "expected": 8795,
+      "pass": true
+    },
+    {
+      "check": "degree survey: total",
+      "actual": 8795,
+      "expected": 8795,
+      "pass": true
+    },
+    {
+      "check": "degree survey: certified",
+      "actual": 8795,
+      "expected": 8795,
+      "pass": true
+    },
+    {
+      "check": "degree survey: c2_equal",
+      "actual": 8794,
+      "expected": 8794,
+      "pass": true
+    },
+    {
+      "check": "degree survey: trinomials",
+      "actual": 31,
+      "expected": 31,
+      "pass": true
+    },
+    {
+      "check": "degree survey: reference_mismatched_fields",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "check": "all validation: checked",
+      "actual": 5699185,
+      "expected": 5699185,
+      "pass": true
+    },
+    {
+      "check": "all validation: mds",
+      "actual": 3534140,
+      "expected": 3534140,
+      "pass": true
+    },
+    {
+      "check": "all validation: violations",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "check": "all validation: tight_k0",
+      "actual": 264,
+      "expected": 264,
+      "pass": true
+    },
+    {
+      "check": "all validation: tight_k1",
+      "actual": 320,
+      "expected": 320,
+      "pass": true
+    },
+    {
+      "check": "all validation: tight_k2",
+      "actual": 172,
+      "expected": 172,
+      "pass": true
+    },
+    {
+      "check": "degree-eight census: checked",
+      "actual": 6184,
+      "expected": 6184,
+      "pass": true
+    },
+    {
+      "check": "degree-eight census: mds",
+      "actual": 2540,
+      "expected": 2540,
+      "pass": true
+    },
+    {
+      "check": "degree-eight census: minimizers",
+      "actual": 92,
+      "expected": 92,
+      "pass": true
+    },
+    {
+      "check": "exists selected_matrices.csv",
+      "actual": "selected_matrices.csv",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "exists slp_runs.csv",
+      "actual": "slp_runs.csv",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "exists rd4.json",
+      "actual": "rd4.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "exists fig_pareto.pdf",
+      "actual": "fig_pareto.pdf",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "exists fig_pareto.png",
+      "actual": "fig_pareto.png",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "exists related_differentials.csv",
+      "actual": "related_differentials.csv",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "exists census_circuits.csv",
+      "actual": "census_circuits.csv",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "exists census_article_statistics.json",
+      "actual": "census_article_statistics.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "exists fig_census.pdf",
+      "actual": "fig_census.pdf",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "exists fig_census.png",
+      "actual": "fig_census.png",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "selected matrix count",
+      "actual": 6,
+      "expected": 6,
+      "pass": true
+    },
+    {
+      "check": "all selected branch numbers five",
+      "actual": 6,
+      "expected": 6,
+      "pass": true
+    },
+    {
+      "check": "all selected run verification flags",
+      "actual": 4002,
+      "expected": 4002,
+      "pass": true
+    },
+    {
+      "check": "roundtrip passed/requested",
+      "actual": 60000,
+      "expected": 60000,
+      "pass": true
+    },
+    {
+      "check": "AES FIPS-197 known-answer test",
+      "actual": "69c4e0d86a7b0430d8cdb78070b4c55a",
+      "expected": "69c4e0d86a7b0430d8cdb78070b4c55a",
+      "pass": true
+    },
+    {
+      "check": "GF(16) exact RD pairs",
+      "actual": 720,
+      "expected": 720,
+      "pass": true
+    },
+    {
+      "check": "four-round truncated active S-box bound",
+      "actual": 25,
+      "expected": 25,
+      "pass": true
+    },
+    {
+      "check": "GF(16) independent C cross-check",
+      "actual": "brute force pairs = 720",
+      "expected": "brute force pairs = 720",
+      "pass": true
+    },
+    {
+      "check": "selected rounds total",
+      "actual": 60000,
+      "expected": 60000,
+      "pass": true
+    },
+    {
+      "check": "independent census minor checks",
+      "actual": 2540,
+      "expected": 2540,
+      "pass": true
+    },
+    {
+      "check": "census SLP rows",
+      "actual": 2540,
+      "expected": 2540,
+      "pass": true
+    },
+    {
+      "check": "selected heuristic runs (excluding external files)",
+      "actual": 4002,
+      "expected": 4002,
+      "pass": true
+    },
+    {
+      "check": "all six RD pairs",
+      "actual": [
+        9180,
+        6120,
+        6120,
+        6120,
+        9180,
+        3060
+      ],
+      "expected": [
+        9180,
+        6120,
+        6120,
+        6120,
+        9180,
+        3060
+      ],
+      "pass": true
+    },
+    {
+      "check": "all six RD triples",
+      "actual": [
+        3060,
+        2040,
+        2040,
+        2040,
+        3060,
+        1020
+      ],
+      "expected": [
+        3060,
+        2040,
+        2040,
+        2040,
+        3060,
+        1020
+      ],
+      "pass": true
+    },
+    {
+      "check": "exists slp\\AES_direct.json",
+      "actual": "slp\\AES_direct.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "SLP AES/direct exact XOR/depth",
+      "actual": [
+        152,
+        6
+      ],
+      "expected": [
+        152,
+        6
+      ],
+      "pass": true
+    },
+    {
+      "check": "exists slp\\AES_paar.json",
+      "actual": "slp\\AES_paar.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "SLP AES/paar exact XOR/depth",
+      "actual": [
+        108,
+        3
+      ],
+      "expected": [
+        108,
+        3
+      ],
+      "pass": true
+    },
+    {
+      "check": "exists slp\\AES_best.json",
+      "actual": "slp\\AES_best.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "SLP AES/best exact XOR/depth",
+      "actual": [
+        108,
+        3
+      ],
+      "expected": [
+        108,
+        3
+      ],
+      "pass": true
+    },
+    {
+      "check": "exists slp\\AES_inverse_paar.json",
+      "actual": "slp\\AES_inverse_paar.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "SLP AES/inverse_paar exact XOR/depth",
+      "actual": [
+        170,
+        6
+      ],
+      "expected": [
+        170,
+        6
+      ],
+      "pass": true
+    },
+    {
+      "check": "exists slp\\YM_C4_direct.json",
+      "actual": "slp\\YM_C4_direct.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "SLP YM_C4/direct exact XOR/depth",
+      "actual": [
+        148,
+        7
+      ],
+      "expected": [
+        148,
+        7
+      ],
+      "pass": true
+    },
+    {
+      "check": "exists slp\\YM_C4_paar.json",
+      "actual": "slp\\YM_C4_paar.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "SLP YM_C4/paar exact XOR/depth",
+      "actual": [
+        101,
+        4
+      ],
+      "expected": [
+        101,
+        4
+      ],
+      "pass": true
+    },
+    {
+      "check": "exists slp\\YM_C4_best.json",
+      "actual": "slp\\YM_C4_best.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "SLP YM_C4/best exact XOR/depth",
+      "actual": [
+        100,
+        4
+      ],
+      "expected": [
+        100,
+        4
+      ],
+      "pass": true
+    },
+    {
+      "check": "exists slp\\YM_C4_inverse_paar.json",
+      "actual": "slp\\YM_C4_inverse_paar.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "SLP YM_C4/inverse_paar exact XOR/depth",
+      "actual": [
+        206,
+        6
+      ],
+      "expected": [
+        206,
+        6
+      ],
+      "pass": true
+    },
+    {
+      "check": "exists slp\\YM_C4d_direct.json",
+      "actual": "slp\\YM_C4d_direct.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "SLP YM_C4d/direct exact XOR/depth",
+      "actual": [
+        128,
+        5
+      ],
+      "expected": [
+        128,
+        5
+      ],
+      "pass": true
+    },
+    {
+      "check": "exists slp\\YM_C4d_paar.json",
+      "actual": "slp\\YM_C4d_paar.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "SLP YM_C4d/paar exact XOR/depth",
+      "actual": [
+        116,
+        3
+      ],
+      "expected": [
+        116,
+        3
+      ],
+      "pass": true
+    },
+    {
+      "check": "exists slp\\YM_C4d_best.json",
+      "actual": "slp\\YM_C4d_best.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "SLP YM_C4d/best exact XOR/depth",
+      "actual": [
+        116,
+        3
+      ],
+      "expected": [
+        116,
+        3
+      ],
+      "pass": true
+    },
+    {
+      "check": "exists slp\\YM_C4d_inverse_paar.json",
+      "actual": "slp\\YM_C4d_inverse_paar.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "SLP YM_C4d/inverse_paar exact XOR/depth",
+      "actual": [
+        217,
+        5
+      ],
+      "expected": [
+        217,
+        5
+      ],
+      "pass": true
+    },
+    {
+      "check": "exists slp\\LS16_direct.json",
+      "actual": "slp\\LS16_direct.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "SLP LS16/direct exact XOR/depth",
+      "actual": [
+        128,
+        5
+      ],
+      "expected": [
+        128,
+        5
+      ],
+      "pass": true
+    },
+    {
+      "check": "exists slp\\LS16_paar.json",
+      "actual": "slp\\LS16_paar.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "SLP LS16/paar exact XOR/depth",
+      "actual": [
+        116,
+        3
+      ],
+      "expected": [
+        116,
+        3
+      ],
+      "pass": true
+    },
+    {
+      "check": "exists slp\\LS16_best.json",
+      "actual": "slp\\LS16_best.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "SLP LS16/best exact XOR/depth",
+      "actual": [
+        116,
+        3
+      ],
+      "expected": [
+        116,
+        3
+      ],
+      "pass": true
+    },
+    {
+      "check": "exists slp\\LS16_inverse_paar.json",
+      "actual": "slp\\LS16_inverse_paar.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "SLP LS16/inverse_paar exact XOR/depth",
+      "actual": [
+        206,
+        5
+      ],
+      "expected": [
+        206,
+        5
+      ],
+      "pass": true
+    },
+    {
+      "check": "exists slp\\YM_C4s_direct.json",
+      "actual": "slp\\YM_C4s_direct.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "SLP YM_C4s/direct exact XOR/depth",
+      "actual": [
+        156,
+        7
+      ],
+      "expected": [
+        156,
+        7
+      ],
+      "pass": true
+    },
+    {
+      "check": "exists slp\\YM_C4s_paar.json",
+      "actual": "slp\\YM_C4s_paar.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "SLP YM_C4s/paar exact XOR/depth",
+      "actual": [
+        102,
+        5
+      ],
+      "expected": [
+        102,
+        5
+      ],
+      "pass": true
+    },
+    {
+      "check": "exists slp\\YM_C4s_best.json",
+      "actual": "slp\\YM_C4s_best.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "SLP YM_C4s/best exact XOR/depth",
+      "actual": [
+        98,
+        4
+      ],
+      "expected": [
+        98,
+        4
+      ],
+      "pass": true
+    },
+    {
+      "check": "exists slp\\YM_C4s_inverse_paar.json",
+      "actual": "slp\\YM_C4s_inverse_paar.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "SLP YM_C4s/inverse_paar exact XOR/depth",
+      "actual": [
+        158,
+        6
+      ],
+      "expected": [
+        158,
+        6
+      ],
+      "pass": true
+    },
+    {
+      "check": "exists slp\\HAD_I_direct.json",
+      "actual": "slp\\HAD_I_direct.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "SLP HAD_I/direct exact XOR/depth",
+      "actual": [
+        160,
+        8
+      ],
+      "expected": [
+        160,
+        8
+      ],
+      "pass": true
+    },
+    {
+      "check": "exists slp\\HAD_I_paar.json",
+      "actual": "slp\\HAD_I_paar.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "SLP HAD_I/paar exact XOR/depth",
+      "actual": [
+        103,
+        4
+      ],
+      "expected": [
+        103,
+        4
+      ],
+      "pass": true
+    },
+    {
+      "check": "exists slp\\HAD_I_best.json",
+      "actual": "slp\\HAD_I_best.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "SLP HAD_I/best exact XOR/depth",
+      "actual": [
+        101,
+        5
+      ],
+      "expected": [
+        101,
+        5
+      ],
+      "pass": true
+    },
+    {
+      "check": "exists slp\\HAD_I_inverse_paar.json",
+      "actual": "slp\\HAD_I_inverse_paar.json",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "SLP HAD_I/inverse_paar exact XOR/depth",
+      "actual": [
+        103,
+        4
+      ],
+      "expected": [
+        103,
+        4
+      ],
+      "pass": true
+    }
+  ]
+}

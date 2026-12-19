@@ -1,0 +1,43 @@
+OUTPUT: <experiment-root>\results\full_20261218_130102_555854
+BUILD: '<experiment-root>\.tools\mingw64\bin\g++.exe' -O3 -std=c++17 '<experiment-root>\src\core.cpp' -o '<experiment-root>\results\full_20261218_130102_555854\core.exe'
+RUN: '<experiment-root>\results\full_20261218_130102_555854\core.exe' survey '<experiment-root>\results\full_20261218_130102_555854' 4 16
+degree 4: 3 irreducible polynomials; total 3
+degree 5: 6 irreducible polynomials; total 9
+degree 6: 9 irreducible polynomials; total 18
+degree 7: 18 irreducible polynomials; total 36
+degree 8: 30 irreducible polynomials; total 66
+degree 9: 56 irreducible polynomials; total 122
+degree 10: 99 irreducible polynomials; total 221
+degree 11: 186 irreducible polynomials; total 407
+degree 12: 335 irreducible polynomials; total 742
+degree 13: 630 irreducible polynomials; total 1372
+degree 14: 1161 irreducible polynomials; total 2533
+degree 15: 2182 irreducible polynomials; total 4715
+degree 16: 4080 irreducible polynomials; total 8795
+RUN: '<experiment-root>\results\full_20261218_130102_555854\core.exe' validation '<experiment-root>\results\full_20261218_130102_555854' 16 1
+validated degree 4
+validated degree 5
+validated degree 8
+EXACT: {"total": 8795, "certified": 8795, "c2_equal": 8794, "trinomials": 31, "reference_mismatched_fields": 0}
+BUILD: '<experiment-root>\.tools\mingw64\bin\g++.exe' -O3 -std=c++17 '<experiment-root>\src\bf.c' -o '<experiment-root>\results\full_20261218_130102_555854\bf.exe'
+brute force pairs = 720
+FIPS AES-128 KAT: 69c4e0d86a7b0430d8cdb78070b4c55a
+Matrix AES direct 152 best 108 roundtrips 10000
+Matrix YM-C4 direct 148 best 100 roundtrips 10000
+Matrix YM-C4d direct 128 best 116 roundtrips 10000
+Matrix LS16 direct 128 best 116 roundtrips 10000
+Matrix YM-C4s direct 156 best 98 roundtrips 10000
+Matrix HAD-I direct 160 best 101 roundtrips 10000
+Census independent/circuit checks 250 / 2540
+Census independent/circuit checks 500 / 2540
+Census independent/circuit checks 750 / 2540
+Census independent/circuit checks 1000 / 2540
+Census independent/circuit checks 1250 / 2540
+Census independent/circuit checks 1500 / 2540
+Census independent/circuit checks 1750 / 2540
+Census independent/circuit checks 2000 / 2540
+Census independent/circuit checks 2250 / 2540
+Census independent/circuit checks 2500 / 2540
+SUCCESS: <experiment-root>\results\full_20261218_130102_555854
+Manuscript tables, actual environment paragraph and Q-factor certificate: <experiment-root>\results\full_20261218_130102_555854
+AUDIT PASSED
